@@ -1,0 +1,10 @@
+sena\model\Aprendiz.class
+sena\dao\FichaDAO.class
+sena\model\Programa.class
+sena\dao\AprendizDAO.class
+sena\controller\AprendizController.class
+sena\controller\ProgramaController.class
+sena\dao\ProgramaDAO.class
+sena\model\Ficha.class
+sena\dao\Conexion.class
+sena\controller\FichaController.class
